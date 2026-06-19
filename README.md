@@ -40,7 +40,6 @@ The purpose of this project is to understand JavaScript Objects and JSON by impl
 
 * JavaScript (ES6)
 * Node.js+
-*
 
 ## How to Run
 
